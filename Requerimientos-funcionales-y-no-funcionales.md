@@ -1,6 +1,6 @@
-# 3. Requisitos del Sistema – Stratroom
+# Requisitos del Sistema – Stratroom
 
-## 3.1 Requerimientos Funcionales
+## 1.1 Requerimientos Funcionales
 
 Los requerimientos funcionales se presentan en la siguiente tabla, organizados por perfil de usuario y funcionalidades comunes:
 
@@ -32,7 +32,7 @@ Los requerimientos funcionales se presentan en la siguiente tabla, organizados p
 
 ---
 
-## 3.2 Requerimientos No Funcionales
+## 1.2 Requerimientos No Funcionales
 
 | ID        | Nombre         | Descripción                                                                 | Tipo de Requerimiento |
 |-----------|----------------|-----------------------------------------------------------------------------|------------------------|
