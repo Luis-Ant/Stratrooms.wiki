@@ -1,4 +1,4 @@
-# Requisitos del Sistema – Stratroom
+# Requisitos del Sistema 
 
 ## 1.1 Requerimientos Funcionales
 
