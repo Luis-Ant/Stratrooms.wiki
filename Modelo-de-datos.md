@@ -1,6 +1,6 @@
 ## Modelo de datos
 
-### 1.1. Entidades principales
+### 1.1 Entidades principales
 
 Las entidades principales se describen en tablas con sus atributos, incluyendo información sobre obligatoriedad, tipo de llave y restricciones.
 
