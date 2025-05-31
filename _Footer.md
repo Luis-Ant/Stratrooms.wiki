@@ -1,0 +1,1 @@
+1. [Especificación del sistema](https://github.com/Luis-Ant/Stratrooms/wiki/Especificaci%C3%B3n-del-sistema)
