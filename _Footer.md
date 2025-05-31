@@ -1,2 +1,0 @@
-1. [Especificación del sistema](https://github.com/Luis-Ant/Stratrooms/wiki/Especificaci%C3%B3n-del-sistema)
-2. [Requerimientos](https://github.com/Luis-Ant/Stratrooms/wiki/Requerimientos-funcionales-y-no-funcionales)
