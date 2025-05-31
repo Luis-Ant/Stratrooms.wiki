@@ -1,1 +1,2 @@
-Welcome to the Stratrooms wiki!
+Documentación del proyecto "Stratrooms"
+
