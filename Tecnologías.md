@@ -1,4 +1,4 @@
-### 4.4 Tecnologías propuestas
+### Tecnologías propuestas
 
 - **Frontend:** React.js con Tailwind CSS para una interfaz moderna y responsiva.
 - **Backend:** Node.js con Express.
